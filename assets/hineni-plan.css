@@ -1,0 +1,48 @@
+/* Hineni revision: preserve the existing warm charcoal/gold system. */
+.cover h1{font-size:119px;line-height:1.01}
+.hero-copy{top:100px}
+.cover .lede{font-size:34px}
+.hineni-copy{top:60px;left:46%;right:70px}
+.hineni-photo{right:59%}
+.hineni h1{font-size:91px}
+.hineni .lede{font-size:29px;line-height:1.45;margin-bottom:24px}
+.hineni-choices{gap:12px;margin-bottom:20px}
+.hineni-choices .btn{font-size:25px;padding:14px 20px}
+.interest-path{margin:20px 0;font-size:25px;gap:12px}
+.interest-path span{flex:1;min-width:0;padding:17px 13px}
+.hineni .small{font-size:27px;line-height:1.5;margin-bottom:18px}
+.pilot-proof{border-left:3px solid #d6b879;padding-left:20px;font-size:25px;line-height:1.5;color:#f4efe6;margin:18px 0 0}
+.hineni .caption{font-size:20px;line-height:1.45;margin-top:16px}
+.roadmap{margin-top:24px}
+.month-detail{padding:27px 0;gap:36px;align-items:flex-start}
+.month-detail>span{font-size:126px;min-width:140px}
+.month-copy{flex:1;min-width:0}
+.month-detail h2{font-size:48px;margin-bottom:20px}
+.workstream-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.workstream-grid h3{font-family:Poppins,sans-serif;font-size:21px;letter-spacing:2px;font-weight:500;color:#d6b879;margin:0 0 14px}
+.workstream-grid p{font-size:27px;line-height:1.5;color:#d4c8b5;margin:0}
+.month-detail .pilot-proof{font-size:25px;margin-top:23px}
+.foundation .lede{max-width:900px;font-size:31px}
+.portrait .hero-copy{top:140px}
+.portrait.cover h1{font-size:119px}
+.portrait .cover h1{font-size:119px}
+.portrait .hineni-photo{height:430px}
+.portrait .hineni-copy{position:relative;inset:auto;padding:55px 65px}
+.portrait .hineni h1{font-size:106px}
+.portrait .hineni .lede{font-size:45px}
+.portrait .hineni-choices{gap:18px;margin-bottom:30px}
+.portrait .hineni-choices .btn{font-size:43px;padding:23px 27px;min-height:156px}
+.portrait .interest-path{font-size:37px;gap:14px;margin:30px 0}
+.portrait .interest-path span{padding:24px 16px}
+.portrait .hineni .small{font-size:43px;line-height:1.5}
+.portrait .pilot-proof{font-size:40px;padding-left:25px;border-width:5px;line-height:1.5}
+.portrait .hineni .caption{font-size:33px;margin-top:30px}
+.portrait .month-detail{gap:25px;padding:35px 0}
+.portrait .month-detail>span{font-size:110px;min-width:115px}
+.portrait .month-detail h2{font-size:70px;margin-bottom:28px}
+.portrait .workstream-grid{grid-template-columns:1fr;gap:30px}
+.portrait .workstream-grid h3{font-size:35px;margin-bottom:12px}
+.portrait .workstream-grid p{font-size:44px;line-height:1.5}
+.portrait .month-detail .pilot-proof{font-size:40px;margin-top:30px}
+.portrait .foundation .lede{font-size:46px}
+@media(prefers-reduced-motion:reduce){.hineni-choices .btn{transition:none}}

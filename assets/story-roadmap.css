@@ -1,0 +1,98 @@
+/* Native 1920/1080 canvas coordinates; inherits the existing charcoal, paper and gold. */
+#scene-roadmap .nb-road-artifact[hidden]{display:none!important}
+#scene-roadmap.nb-road-active #month-description,#scene-roadmap.nb-road-active #month-proof{display:none}
+#scene-roadmap .nb-road-artifact{color:#f4efe6;font-family:Poppins,sans-serif;min-width:0;outline:none}
+#scene-roadmap.nb-road-active .month-detail{padding-top:10px;padding-bottom:8px}
+#scene-roadmap.nb-road-active .month-detail h2{margin-bottom:8px}
+html:not(.portrait) #scene-roadmap.nb-road-active .intro .eyebrow{font-size:17px;margin-bottom:6px}
+html:not(.portrait) #scene-roadmap.nb-road-active .intro h1{font-size:56px;line-height:1.05;margin-bottom:10px}
+html:not(.portrait) #scene-roadmap.nb-road-active .intro h1 br{display:none}
+html:not(.portrait) #scene-roadmap.nb-road-active .intro h1 em{margin-left:.2em}
+html:not(.portrait) #scene-roadmap.nb-road-active .roadmap{margin-top:10px}
+html:not(.portrait) #scene-roadmap.nb-road-active .month-tabs .btn{min-height:64px;font-size:32px;padding:6px 14px}
+html:not(.portrait) #scene-roadmap.nb-road-active .month-tabs .btn span{font-size:14px}
+html:not(.portrait) #scene-roadmap.nb-road-active .story-road-line{height:28px;margin:5px 0}
+html:not(.portrait) #scene-roadmap.nb-road-active .month-detail>span{display:none}
+html:not(.portrait) #scene-roadmap.nb-road-active .month-detail h2{font-size:32px;margin-bottom:6px}
+html:not(.portrait) #scene-roadmap.nb-road-active .nb-road-artifact-head{padding-bottom:8px}
+html:not(.portrait) #scene-roadmap.nb-road-active .nb-review-row{min-height:54px;padding-top:4px;padding-bottom:4px}
+html:not(.portrait) #scene-roadmap.nb-road-active .nb-review-handoff{padding:6px 10px}
+html:not(.portrait) #scene-roadmap.nb-road-active .nb-review-decision{padding:8px 14px 10px}
+html:not(.portrait) #scene-roadmap.nb-road-active .nb-road-boundary{margin-top:6px}
+html:not(.portrait) #scene-roadmap.nb-road-active .roadmap>.caption{margin-top:8px}
+.nb-road-artifact-head{display:flex;align-items:baseline;justify-content:space-between;gap:25px;border-bottom:1px solid #61594b;padding-bottom:13px}
+.nb-road-artifact-head>span{font-size:16px;letter-spacing:1.5px;color:#d6b879;max-width:420px}
+.nb-road-artifact-head>strong{font-family:Baskervville,serif;font-size:29px;font-weight:400}
+.nb-review-sheet{margin-top:5px}
+.nb-review-row{position:relative;display:grid;grid-template-columns:38px minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:18px;padding:10px 12px;border-bottom:1px solid #61594b;min-height:75px}
+.nb-review-row:before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#bc9b5d18,transparent);clip-path:inset(0 calc((1 - var(--review-progress,0))*100%) 0 0)}
+.nb-review-index{font-size:21px;color:#d6b879}
+.nb-review-row h3{font-family:Poppins,sans-serif;font-size:20px;line-height:1.25;font-weight:500;color:#f4efe6;margin:0 0 3px}
+.nb-review-row p{font-size:20px;line-height:1.35;color:#d4c8b5;margin:0}
+.nb-review-note{padding-left:17px;border-left:2px solid #bc9b5d}
+.nb-review-note small{font-size:12px;letter-spacing:1px;color:#d6b879}
+.nb-review-note p{font-size:18px;line-height:1.35}
+.nb-review-handoff{display:flex;align-items:center;gap:20px;padding:12px 10px;color:#d4c8b5;font-size:19px}
+.nb-review-handoff svg{width:130px;height:24px;overflow:visible}
+.nb-review-handoff path{fill:none;stroke:#d6b879;stroke-width:2;stroke-dasharray:180;stroke-dashoffset:calc(180*(1 - var(--handoff-progress,0)))}
+.nb-review-handoff strong{font-size:23px;font-weight:500}
+.nb-review-deciding .nb-review-handoff{color:#f4efe6}
+.nb-review-decision{background:#29251f;padding:12px 16px 14px;border:1px solid #8d8069}
+.nb-review-decision-label{font-size:18px;line-height:1.35;margin:0 0 10px;color:#d6b879}
+.nb-review-branches{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:14px}
+.nb-review-branch{display:flex;align-items:center;gap:12px;min-height:47px;padding:8px 12px;border-left:3px solid #61594b;background:#1d1a17}
+.nb-review-branch>span{color:#d6b879;font-family:Baskervville,serif;font-size:26px}
+.nb-review-branch>strong{font-size:21px;line-height:1.2;font-weight:400}
+.nb-review-branch.nb-review-selected{border-color:#d6b879;background:#d6b879;color:#1d1a17}
+.nb-review-selected>span{color:#1d1a17}
+.nb-review-result{font-size:20px;line-height:1.35;margin:10px 0 0;min-height:27px}
+.nb-road-boundary{font-size:15px;line-height:1.4;color:#d4c8b5;margin:10px 0 0}
+.nb-road-current.nb-review-row{outline:1px solid #d6b879;outline-offset:-1px}
+.nb-road-document{border:1px solid #8d8069;background:#f4efe6;color:#1d1a17;padding:25px 30px;margin-top:20px}
+.nb-road-document-brand{font-size:15px;letter-spacing:2px;color:#775b2d;border-bottom:1px solid #c5bba9;padding-bottom:12px}
+.nb-road-document-name{font-family:Baskervville,serif;font-size:36px;margin:16px 0 22px}
+.nb-road-document-fields{display:grid;grid-template-columns:1fr 45px 1fr;gap:15px;align-items:center}
+.nb-road-field{min-height:90px;border:1px solid #c5bba9;padding:16px;background:#e8dfd2;display:flex;flex-direction:column;gap:8px}
+.nb-road-field small{font-size:14px;letter-spacing:1px;color:#775b2d}
+.nb-road-field strong{font-size:25px;font-weight:400;line-height:1.35}
+.nb-road-field-arrow{text-align:center;color:#775b2d;font-size:34px}
+.nb-road-output{border-left:3px solid #d6b879;padding:8px 0 8px 20px;margin-top:20px}
+.nb-road-output small{display:block;font-size:14px;letter-spacing:1.5px;color:#d6b879}
+.nb-road-output strong{display:block;font-size:28px;font-weight:400;line-height:1.4;margin:4px 0}
+.nb-road-output p{font-size:23px;color:#d4c8b5;margin:0;line-height:1.4}
+.portrait #scene-roadmap.nb-road-active .month-detail{display:block;padding-top:30px}
+.portrait #scene-roadmap.nb-road-active .month-detail>span{display:none}
+.portrait #scene-roadmap.nb-road-active .month-detail h2{font-size:63px;margin-bottom:20px}
+.portrait .nb-road-artifact-head{display:block;padding-bottom:22px}
+.portrait .nb-road-artifact-head>span{display:block;font-size:30px;line-height:1.4;max-width:none;letter-spacing:1px;margin-bottom:12px}
+.portrait .nb-road-artifact-head>strong{font-size:48px;line-height:1.2}
+.portrait .nb-review-row{grid-template-columns:48px minmax(0,1fr);gap:12px 18px;padding:24px 12px;min-height:190px}
+.portrait .nb-review-index{font-size:37px;align-self:start}
+.portrait .nb-review-row h3{font-size:35px;margin-bottom:8px}
+.portrait .nb-review-row p{font-size:37px;line-height:1.35}
+.portrait .nb-review-note{grid-column:2;padding-left:18px}
+.portrait .nb-review-note small{font-size:24px}
+.portrait .nb-review-note p{font-size:34px}
+.portrait .nb-review-handoff{font-size:31px;gap:15px;padding:24px 10px}
+.portrait .nb-review-handoff svg{width:80px;flex:none}
+.portrait .nb-review-handoff strong{font-size:35px;line-height:1.25}
+.portrait .nb-review-decision{padding:24px}
+.portrait .nb-review-decision-label{font-size:34px;margin-bottom:20px}
+.portrait .nb-review-branches{grid-template-columns:1fr;gap:14px}
+.portrait .nb-review-branch{min-height:95px;padding:16px 20px;border-left-width:5px;gap:22px}
+.portrait .nb-review-branch>span{font-size:43px}
+.portrait .nb-review-branch>strong{font-size:37px}
+.portrait .nb-review-result{font-size:36px;line-height:1.4;margin-top:22px}
+.portrait .nb-road-boundary{font-size:31px;margin-top:22px;line-height:1.4}
+.portrait .nb-road-document{padding:28px;margin-top:25px}
+.portrait .nb-road-document-brand{font-size:26px;padding-bottom:20px}
+.portrait .nb-road-document-name{font-size:53px;margin:24px 0}
+.portrait .nb-road-document-fields{grid-template-columns:1fr;gap:15px}
+.portrait .nb-road-field{min-height:130px;padding:24px}
+.portrait .nb-road-field small{font-size:25px}
+.portrait .nb-road-field strong{font-size:40px}
+.portrait .nb-road-field-arrow{font-size:46px;line-height:1;transform:rotate(90deg)}
+.portrait .nb-road-output{padding:12px 0 12px 24px;margin-top:25px;border-width:5px}
+.portrait .nb-road-output small{font-size:26px}
+.portrait .nb-road-output strong{font-size:44px}
+.portrait .nb-road-output p{font-size:37px}

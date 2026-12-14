@@ -1,0 +1,2 @@
+/* Keep fixed navigation outside the scrolling reading viewport. */
+@media(max-width:1100px){main{height:calc(100% - 158px);scroll-padding-block:20px}body{background:#1d1a17}[data-hf-nav-cluster]{z-index:1000!important}}

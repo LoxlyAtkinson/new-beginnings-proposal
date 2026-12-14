@@ -1,0 +1,63 @@
+{
+  "months": [
+    {
+      "title": "Open sign-ups",
+      "hineni": "Open separate forms for people and businesses. Publish agreed invitations for Somerset West.",
+      "business": "Confirm services, areas and availability. Start the website and enquiry forms.",
+      "proof": "Check: who leaves details and responds to the invitation?"
+    },
+    {
+      "title": "Run the first activity",
+      "hineni": "You lead the activity and business conversations. We provide agreed invitations, forms and follow-up.",
+      "business": "Launch the agreed website and test enquiry and appointment requests.",
+      "proof": "Check: who takes part, and what help will businesses offer?"
+    },
+    {
+      "title": "Review the first 3 months",
+      "hineni": "Check who returns, what businesses have agreed to do and how much time it takes.",
+      "business": "Review homeowner enquiries and appointments. Improve the pages and messages.",
+      "proof": "App decision: keep testing, change the idea or request a separate development quote."
+    },
+    {
+      "title": "Improve the follow-up",
+      "hineni": "Improve welcome messages and invitations using participants’ feedback.",
+      "business": "Improve pages and posts using actual enquiries and common questions.",
+      "proof": "Check: are people returning, and can you manage the work?"
+    },
+    {
+      "title": "Invite more people",
+      "hineni": "Use the approaches that worked. Consider another area when you have capacity.",
+      "business": "Improve the agreed adverts and follow-up for your services and areas.",
+      "proof": "Check: which posts and invitations bring people who take the next step?"
+    },
+    {
+      "title": "Agree what comes next",
+      "hineni": "Review participation and business support. Agree the next stage, including any separate app work.",
+      "business": "Review enquiries, confirmed appointments and the next 6 months’ work.",
+      "proof": "Decide: what should continue, change or receive more investment?"
+    }
+  ],
+  "paths": {
+    "supporter": {
+      "first": "Join the local group",
+      "middle": "Take part",
+      "last": "Join in again",
+      "description": "Start in Somerset West. Invite people to greet neighbours and care for the area. Send a welcome and one clear activity invitation.",
+      "measure": "Check: who takes part and comes back?"
+    },
+    "business": {
+      "first": "Leave business details",
+      "middle": "Speak with Patricia",
+      "last": "Agree how to help",
+      "description": "A local business leaves its details. Arrange a conversation with you and record what it agrees to offer.",
+      "measure": "Check: which businesses make a clear agreement?"
+    },
+    "resources": {
+      "first": "Ask for resources",
+      "middle": "Read and ask questions",
+      "last": "Choose further updates",
+      "description": "Send your approved faith and identity material to people who request it. Let them choose whether to receive further messages.",
+      "measure": "Check: what do people ask for and find useful?"
+    }
+  }
+}

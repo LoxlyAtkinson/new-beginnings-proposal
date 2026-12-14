@@ -1,0 +1,8 @@
+import {initFoundationModel} from './foundation-3d.js';
+const canvas=document.getElementById('foundation-canvas');
+const model=initFoundationModel(canvas);window.__foundationModel=model;
+const copy=['Explain your home services and how people can join Hineni.','Help nearby homeowners, community members and businesses find you.','Let interested people leave their details and choose what they want.','Invite someone to take part, discuss business support or request a consultation.'];
+function selectStage(i){model.setStage(i);document.querySelectorAll('[data-stage]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.stage)===i)));document.getElementById('stage-copy').textContent=copy[i];}
+document.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>selectStage(Number(b.dataset.stage)));
+if(!model.ready){canvas.hidden=true;document.getElementById('model-fallback').hidden=false;document.querySelectorAll('[data-rotate],[data-model-reset]').forEach(b=>b.hidden=true)}else{model.resize(1000,document.documentElement.classList.contains('portrait')?440:480);let point=null;canvas.onpointerdown=e=>{point=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(!point)return;model.rotate((e.clientX-point[0])*.006,(e.clientY-point[1])*.006);point=[e.clientX,e.clientY]};canvas.onpointerup=canvas.onpointercancel=()=>point=null;canvas.onkeydown=e=>{const a={ArrowLeft:[-.16,0],ArrowRight:[.16,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(a){e.preventDefault();e.stopPropagation();model.rotate(...a)}};document.querySelectorAll('[data-rotate]').forEach(b=>b.onclick=()=>model.rotate(Number(b.dataset.rotate),0));document.querySelector('[data-model-reset]').onclick=()=>model.reset();}
+selectStage(0);

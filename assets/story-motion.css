@@ -1,0 +1,87 @@
+html,body{overflow:clip!important}
+.story-focus{outline:3px solid var(--gold);outline-offset:4px;border-radius:8px}
+.story-focus.nb-road-output,.story-focus.nb-review-decision,.story-focus.nb-contact-routes,.story-focus.story-foundation-product,.story-focus.story-hineni-product,.story-focus.booking-card,.story-focus.calendar,.story-focus.comparison-totals,.story-focus.search-result,.story-focus#lead-form,.story-focus.nb-discovery-page,.story-focus.nb-discovery-edit{outline-offset:-3px}
+.nb-discovery-answer-result.story-focus,.nb-discovery-next-question.story-focus,.result-body.story-focus,.offer-total.story-focus,.price.story-focus,.vat.story-focus,.term-total.story-focus,.funnel>.caption.story-focus,.included>.caption.story-focus,.price-block>.caption.story-focus,.website-preview>.caption.story-focus,.comparison>.caption.story-focus,.booking-card>.caption.story-focus{outline-offset:2px;padding:6px 10px}
+.offer-cap-schedule,.offer-cap-separate{display:inline-block;border-radius:6px;padding:2px 4px}
+.offer-cap-schedule.story-focus,.offer-cap-separate.story-focus{padding:6px 10px;outline-offset:1px}
+#usual-total.story-focus,#fee-difference.story-focus{display:inline-block;padding:4px 10px;outline-offset:2px}
+#usual-total,#fee-difference,.offer-total strong,.price,.term-total strong{font-variant-numeric:tabular-nums}
+button:focus-visible,a:focus-visible,input:focus-visible,canvas:focus-visible{outline-offset:2px!important}
+.slide-body{padding-inline:10px}.cover .slide-body,.hineni .slide-body,.next .slide-body{padding-inline:0}
+.light{--muted:#464139}
+.light .eyebrow,.light h1 em,.light h2 em,.light .service-list,.light .result-body h2,.light .comparison-totals .offer-total,.light .included .eyebrow,.light .included>p>span,.light .story-facts i,.light .included .story-included>span:after{color:#5e451d}
+#scene-booking .booking-card .eyebrow{color:#d6b879!important}
+#scene-booking .booking-card .btn:disabled{opacity:.82!important;color:#f4efe6!important;background:#3a3328!important;border-color:#a89678!important}
+.booking-hineni-note{font-size:20px;color:#e3c98d;background:#2a251f;border-left:3px solid #bc9b5d;padding:8px 12px;margin:10px 0 0;border-radius:4px}.booking-hineni-note[hidden]{display:none!important}.portrait .booking-hineni-note{font-size:32px;padding:12px 16px}
+.included>p:not(.eyebrow):not(.caption)>span{font-size:0}.included>p:not(.eyebrow):not(.caption)>span:after{content:'✓';font-size:24px;color:#5e451d;opacity:.45}.included .story-included>span:after{opacity:1;font-size:27px}
+.portrait .included>p:not(.eyebrow):not(.caption)>span:after{font-size:36px}.portrait .included .story-included>span:after{font-size:40px}
+.portrait .mock-site{height:630px!important}.portrait .website-preview.phone .mock-copy{top:120px!important}.portrait .website-preview.phone .mock-copy h2{font-size:74px!important;margin-bottom:18px!important}
+#scene-website .mock-copy h2 em{color:#e3c98d}
+.comparison>label[hidden],#room-reveal[hidden]{display:none!important}
+.browser-bar,.website-preview .caption,.included .caption,.comparison-totals .caption,.price-block .caption,.search-result>.caption,.result-domain,.lead-card .tag,.story-term{color:#464139;opacity:1}
+#scene-website .mock-site:after{background:linear-gradient(90deg,rgba(24,22,19,.94) 0%,rgba(24,22,19,.80) 62%,rgba(24,22,19,.48) 100%)}
+#scene-website .website-preview[data-story-site="hineni"] .mock-site:after{background:linear-gradient(180deg,rgba(24,22,19,.80) 0%,rgba(24,22,19,.78) 55%,rgba(24,22,19,.92) 100%)}
+.portrait .website-preview.phone{margin-inline:auto}
+.portrait .field-grid{grid-template-columns:1fr!important;gap:18px}
+.portrait .funnel{row-gap:14px;column-gap:10px}
+.portrait .funnel>.caption{padding:6px 8px}
+html:not(.portrait) #scene-visibility .intro .eyebrow{margin-bottom:10px}
+html:not(.portrait) #scene-visibility .intro h1{font-size:78px;margin-bottom:10px}
+html:not(.portrait) #scene-visibility .discovery-layout{margin-top:26px}
+html:not(.portrait) #scene-capture .intro .eyebrow{margin-bottom:8px}
+html:not(.portrait) #scene-capture .intro h1{font-size:72px;margin-bottom:10px}
+html:not(.portrait) #scene-capture .capture-layout{margin-top:14px;gap:50px}
+html:not(.portrait) #scene-capture .form-required{font-size:20px;margin-bottom:10px}
+html:not(.portrait) #scene-capture .field-grid{gap:10px 20px}
+html:not(.portrait) #scene-capture form label{font-size:21px}
+html:not(.portrait) #scene-capture input:not([type=range]):not([type=checkbox]){height:54px;margin-top:6px;font-size:23px;padding:8px 14px}
+html:not(.portrait) #scene-capture .inline-error{font-size:16px;line-height:1.25;margin-top:4px}
+html:not(.portrait) #scene-capture .checkbox{margin-top:10px;font-size:20px}
+html:not(.portrait) #scene-capture .feedback{min-height:26px;font-size:20px;margin:8px 0}
+html:not(.portrait) #scene-capture #lead-form button[type="submit"]{min-height:60px;padding:10px 24px;font-size:23px}
+html:not(.portrait) #scene-crm .intro .eyebrow{margin-bottom:8px}
+html:not(.portrait) #scene-crm .intro h1{font-size:76px;margin-bottom:10px}
+html:not(.portrait) #scene-crm .intro .lede{font-size:26px;margin-bottom:10px}
+html:not(.portrait) #scene-crm .crm-board{margin-top:16px;min-height:270px}
+html:not(.portrait) #scene-crm .crm-column{min-height:270px;padding:20px}
+html:not(.portrait) #scene-crm .crm-bottom{margin-top:16px;gap:12px}
+html:not(.portrait) #scene-crm .crm-bottom .btn{min-height:62px;padding:10px 22px;font-size:23px}
+html:not(.portrait) #scene-crm .caption{margin-top:10px}
+html:not(.portrait) #scene-offer .intro .eyebrow{margin-bottom:8px}
+html:not(.portrait) #scene-offer .intro h1{font-size:78px;margin-bottom:10px}
+html:not(.portrait) #scene-offer .offer-layout{margin-top:16px;gap:60px}
+html:not(.portrait) #scene-offer .price{font-size:120px;line-height:1.05}
+html:not(.portrait) #scene-offer .vat{font-size:25px;margin:8px 0 14px}
+html:not(.portrait) #scene-offer .story-term{margin:10px 0 14px}
+html:not(.portrait) #scene-offer .term-total{padding-top:14px;margin-bottom:16px}
+html:not(.portrait) #scene-offer .price-block>.btn{min-height:62px;padding:12px 24px}
+html:not(.portrait) #scene-offer .price-block .caption{margin-top:12px}
+html:not(.portrait) #scene-offer .included{padding:20px 28px}
+html:not(.portrait) #scene-offer .included .eyebrow{margin-bottom:14px}
+html:not(.portrait) #scene-offer .included>p:not(.eyebrow):not(.caption){font-size:24px;padding-bottom:10px;margin-bottom:12px}
+html:not(.portrait) #scene-offer .included .caption{margin-top:12px}
+html:not(.portrait) #scene-fee-detail .intro .eyebrow{margin-bottom:10px}
+html:not(.portrait) #scene-fee-detail .intro h1{font-size:80px;margin-bottom:12px}
+html:not(.portrait) #scene-fee-detail .fee-layout{margin-top:20px}
+html:not(.portrait) #scene-fee-detail .fee-lines{margin-top:24px}
+html:not(.portrait) #scene-fee-detail .comparison-totals{padding:22px 26px}
+html:not(.portrait) #scene-fee-detail .comparison-totals>p:not(.caption){margin-bottom:16px}
+.story-cursor{position:absolute;z-index:90;pointer-events:none;width:42px;height:50px;transform-origin:3px 3px;filter:drop-shadow(0 3px 3px #0003)}.story-cursor svg{width:42px;height:50px;display:block}.story-cursor span{position:absolute;top:4px;left:44px;background:#bc9b5d;color:#1d1a17;padding:4px 12px;border-radius:5px;font:600 19px Poppins,sans-serif}.story-cursor[hidden]{display:none}.story-site-tabs{display:flex;gap:6px;padding:7px 0 12px}.story-site-tabs button{padding:10px 18px;min-height:78px;border:1px solid #a99b84;border-radius:5px;font:500 22px Poppins,sans-serif;background:#f4efe6;color:#1d1a17;cursor:pointer}.story-site-tabs button[aria-pressed=true]{background:#bc9b5d;border-color:#bc9b5d}.story-site-tabs button:focus-visible{outline:4px solid #775b2d;outline-offset:3px}.story-facts{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:22px;color:#1d1a17}.story-facts span{padding:8px 12px;border:1px solid #a99b84;border-radius:25px;background:#f4efe6}.story-facts i{font-style:normal;color:#775b2d}.story-facts:not(.story-facts-live){display:none}.story-post{position:absolute;inset:0;z-index:3;background:#fffdf8;display:grid;grid-template-columns:45% 55%;grid-template-rows:60px 1fr;border:1px solid #c5bba9}.story-post[hidden]{display:none}.story-post-author{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:10px 18px;font-size:15px;letter-spacing:1px;color:#1d1a17}.story-post-author img{width:32px!important;height:32px!important;position:static!important;object-fit:contain!important}.story-post-author small{margin-left:auto;font-size:12px;color:#625d54}.story-post>.story-post-photo{position:static!important;width:100%;height:100%;object-fit:cover!important}.story-post-copy{align-self:center;padding:25px;color:#1d1a17}.story-post-copy h2{font-size:41px;line-height:1.1;margin-bottom:18px}.story-post-copy p{font-size:20px;line-height:1.5}.story-post-copy>span{display:inline-block;padding:10px 14px;background:#bc9b5d;border-radius:4px;font-size:18px}.story-road-line{display:flex;align-items:center;gap:22px;margin:0 0 10px;color:#e3c98d;font-size:18px;letter-spacing:3px}.story-road-line svg{width:100%;height:45px;overflow:visible}.story-road-track{stroke:#61594b;stroke-width:4;fill:none}.story-road-fill{stroke:#bc9b5d;stroke-width:4;fill:none;stroke-dasharray:1;stroke-dashoffset:1}.story-road-line circle{fill:#29251f;stroke:#bc9b5d;stroke-width:3}.story-road-line circle.past{fill:#bc9b5d}.story-term{margin:16px 0 22px;font-size:20px;color:#625d54;opacity:0}.story-term-live{opacity:1}.story-term>div{display:flex;gap:8px;max-width:390px;margin-top:8px}.story-term i{height:8px;background:#bc9b5d;flex:1;border-radius:2px}.included .story-included>span{font-size:0}.included .story-included>span:after{content:'✓';font-size:27px;color:#775b2d}.portrait .story-cursor{width:56px;height:65px}.portrait .story-cursor svg{width:56px;height:65px}.portrait .story-cursor span{font-size:28px;top:50px}.portrait .story-site-tabs button{min-height:150px;font-size:40px;flex:1}.portrait .story-site-tabs{gap:16px;padding:12px 0 20px}.portrait .story-facts{font-size:36px;gap:14px;flex-wrap:wrap}.portrait .story-post{grid-template-rows:90px 1fr;grid-template-columns:42% 58%}.portrait .story-post-author{font-size:25px;padding:18px}.portrait .story-post-author img{width:50px!important;height:50px!important}.portrait .story-post-author small{font-size:19px}.portrait .story-post-copy{padding:24px}.portrait .story-post-copy h2{font-size:57px}.portrait .story-post-copy p{font-size:34px}.portrait .story-post-copy>span{font-size:30px}.portrait .story-road-line{font-size:28px;margin-block:28px}.portrait .story-road-line svg{height:70px}.portrait .story-term{font-size:34px}.portrait .story-term>div{max-width:none}.portrait .story-term i{height:14px}.portrait .included .story-included>span:after{font-size:40px}@media(prefers-reduced-motion:reduce){.story-focus{translate:none!important}.story-cursor{display:none!important}}
+
+.portrait .next[data-story-next-beat="0"] .next-list li:not(:nth-child(1)),.portrait .next[data-story-next-beat="1"] .next-list li:not(:nth-child(2)),.portrait .next[data-story-next-beat="2"] .next-list li:not(:nth-child(3)),.portrait .next[data-story-next-beat="3"] .next-list li:not(:nth-child(3)){display:none}
+
+.story-running *{transition:none!important;animation:none!important}
+.story-running [data-anim]{opacity:1!important;transform:none!important}
+html:not(.portrait) #scene-website .intro .eyebrow{margin-bottom:12px}
+html:not(.portrait) #scene-website .intro h1{font-size:78px;margin-bottom:14px}
+html:not(.portrait) #scene-website .intro .lede{margin-bottom:14px}
+html:not(.portrait) #scene-website .website-layout{margin-top:16px}
+html:not(.portrait) #scene-website .story-site-tabs{padding:4px 0 8px}
+html:not(.portrait) #scene-website .story-site-tabs button{min-height:60px;padding:8px 16px;font-size:20px}
+html:not(.portrait) #scene-website .mock-site{height:345px}
+html:not(.portrait) #scene-website .mock-brand{top:16px;font-size:36px}
+html:not(.portrait) #scene-website .mock-copy{top:78px}
+html:not(.portrait) #scene-website .mock-copy h2{font-size:52px;margin-bottom:14px}
+html:not(.portrait) #scene-website .website-preview.phone .mock-copy{top:76px}
+html:not(.portrait) #scene-website .website-preview.phone .mock-copy h2{font-size:44px;margin-bottom:14px}
+html:not(.portrait) #scene-website .website-preview>.caption{margin-top:10px}

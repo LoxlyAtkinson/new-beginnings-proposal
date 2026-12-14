@@ -1,0 +1,2 @@
+/* Public narration starts at source time zero; all later actions belong to that clock. */
+window.__nbNarrationCue=async(id,phase='before')=>{if(phase==='before'){if(!window.__nbStorySeek)throw new Error('The visual story is loading. Please try Play again.');window.__nbStorySeek(id,0,'loading');}else if(id==='capture-00'){document.querySelector('[data-fill-demo]').click();document.querySelector('#lead-form button[type=submit]').click();}return{id,phase,state:window.__nbState()};};

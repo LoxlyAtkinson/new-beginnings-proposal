@@ -1,0 +1,64 @@
+/* Narration-only illustration: existing manual result restores on release. */
+.search-result.nb-discovery-active{padding:20px 28px;min-width:0;}
+.search-result.nb-discovery-active>:not(.nb-discovery-stage){display:none!important;}
+.nb-discovery-stage{color:#1d1a17;font-family:Poppins,sans-serif;pointer-events:none;line-height:1.4;}
+.nb-discovery-stage[hidden]{display:none!important;}
+.nb-discovery-stage *{box-sizing:border-box;animation:none!important;transition:none!important;}
+.nb-discovery-stage p,.nb-discovery-stage h2,.nb-discovery-stage h3{margin:0;}
+.nb-discovery-mark{font-family:Baskervville,serif;font-size:30px;line-height:1.15;padding-bottom:10px;border-bottom:1px solid #c5bba9;}
+.nb-discovery-label{font-size:20px;color:#464139;margin:8px 0 12px!important;line-height:1.4;}
+.nb-discovery-step{font-size:21px;letter-spacing:1px;color:#5e451d;margin-bottom:12px!important;}
+.nb-discovery-body{min-height:280px;position:relative;}
+.nb-discovery-body h3{font-family:Baskervville,serif;font-size:40px;font-weight:400;line-height:1.13;margin-bottom:14px;}
+.nb-discovery-facts{margin:0;display:grid;gap:8px;}
+.nb-discovery-facts>div{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:10px 14px;border-left:4px solid transparent;background:#e8dfd2;}
+.nb-discovery-facts dt{font-size:23px;font-weight:500;}
+.nb-discovery-facts dd{font-size:25px;line-height:1.35;margin:0;}
+.nb-discovery-providers{display:flex;gap:12px;margin:12px 0;flex-wrap:wrap;font-size:22px;}
+.nb-discovery-providers span{border-bottom:3px solid transparent;padding:3px 8px;}
+.nb-discovery-query{font-size:26px;padding:14px 18px;border:1px solid #bc9b5d;border-radius:24px;background:#fffaf2;}
+.nb-discovery-query:before{content:'“';color:#5e451d;font-family:Baskervville,serif;}
+.nb-discovery-query:after{content:'”';color:#5e451d;font-family:Baskervville,serif;}
+.nb-discovery-next-question{font-size:23px;margin-top:12px!important;}
+.nb-discovery-page{border:1px solid #c5bba9;padding:20px 24px;background:#fffaf2;}
+.nb-discovery-page .nb-discovery-page-brand{font-size:19px;letter-spacing:2px;margin-bottom:12px;}
+.nb-discovery-page p{font-size:26px;line-height:1.45;}
+.nb-discovery-page .nb-discovery-page-area{color:#5e451d;font-size:23px;margin:12px 0;}
+.nb-discovery-action{display:inline-block;background:#bc9b5d;padding:10px 16px;margin-top:12px;font-size:24px;color:#1d1a17;}
+.nb-discovery-answer{padding:18px 22px;border-left:5px solid #bc9b5d;background:#fffaf2;margin-top:14px;}
+.nb-discovery-answer p{font-size:26px;line-height:1.45;}
+.nb-discovery-answer .nb-discovery-label{font-size:20px;margin:0 0 8px!important;}
+.nb-discovery-check{font-size:27px;margin-bottom:14px!important;}
+.nb-discovery-edit{padding:14px 18px;background:#e8dfd2;margin-top:10px;}
+.nb-discovery-edit span{font-size:20px;color:#464139;display:block;margin-bottom:6px;}
+.nb-discovery-edit strong{font-size:28px;line-height:1.3;font-weight:500;display:block;}
+.nb-discovery-edit.after{border-left:5px solid #5e451d;background:#fffaf2;}
+.nb-discovery-note{font-size:23px;margin-top:12px!important;}
+.nb-discovery-guarantee{font-size:21px;line-height:1.45;border-top:1px solid #c5bba9;margin-top:14px!important;padding:10px 4px 0;}
+.portrait .search-result.nb-discovery-active{padding:32px;}
+.portrait .nb-discovery-mark{font-size:49px;}
+.portrait .nb-discovery-label{font-size:44px;line-height:1.4;}
+.portrait .nb-discovery-step{font-size:44px;letter-spacing:0;}
+.portrait .nb-discovery-body{min-height:690px;}
+.portrait .nb-discovery-body h3{font-size:62px;}
+.portrait .nb-discovery-facts>div{grid-template-columns:1fr;gap:8px;padding:20px 18px;}
+.portrait .nb-discovery-facts dt{font-size:44px;}
+.portrait .nb-discovery-facts dd{font-size:46px;line-height:1.45;}
+.portrait .nb-discovery-providers{font-size:44px;gap:14px;margin:25px 0;}
+.portrait .nb-discovery-next-question{font-size:43px;}
+.portrait .nb-discovery-page{padding:30px;}
+.portrait .nb-discovery-page .nb-discovery-page-brand{font-size:37px;letter-spacing:1px;}
+.portrait .nb-discovery-page p,.portrait .nb-discovery-answer p{font-size:48px;line-height:1.45;}
+.portrait .nb-discovery-page .nb-discovery-page-area{font-size:43px;}
+.portrait .nb-discovery-action{font-size:45px;padding:20px;}
+.portrait .nb-discovery-query{font-size:49px;padding:25px;}
+.portrait .nb-discovery-answer{padding:27px;margin-top:25px;}
+.portrait .nb-discovery-answer .nb-discovery-label{font-size:44px;}
+.portrait .nb-discovery-check{font-size:49px;}
+.portrait .nb-discovery-edit{padding:24px;margin-top:20px;}
+.portrait .nb-discovery-edit span{font-size:44px;}
+.portrait .nb-discovery-edit strong{font-size:51px;}
+.portrait .nb-discovery-note{font-size:43px;line-height:1.4;}
+.portrait .nb-discovery-guarantee{font-size:44px;line-height:1.4;margin-top:25px!important;padding-top:20px;}
+
+.nb-discovery-answer-phase>.nb-discovery-guarantee{display:none}.portrait .nb-discovery-answer-result .nb-discovery-note{font-size:43px}.portrait .nb-discovery-answer-result .nb-discovery-answer p{font-size:46px}
