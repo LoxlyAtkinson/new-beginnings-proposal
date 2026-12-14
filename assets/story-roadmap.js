@@ -79,6 +79,7 @@ function output(month,t,reduced){const stages=outputs[month].stages;let index=0;
  surface.querySelector('.nb-road-field-from small').textContent=separateForms?'COMMUNITY FORM':'INPUT';
  surface.querySelector('.nb-road-field-to small').textContent=separateForms?'BUSINESS FORM':'PLANNED NEXT STEP';
  surface.querySelector('.nb-road-field-arrow').textContent=separateForms?'OR':'→';
+ surface.querySelector('.nb-road-field-arrow').style.transform=separateForms?'none':'';
  surface.querySelector('.nb-road-document-name').textContent=s[3];surface.querySelector('.nb-road-field-from strong').textContent=s[4];surface.querySelector('.nb-road-field-to strong').textContent=s[5];surface.querySelector('.nb-road-output strong').textContent=s[1];surface.querySelector('.nb-road-output p').textContent=s[2];
  const p=reduced?1:ease((t-s[0])/.7);document.style.transform=`translateY(${10*(1-p)}px)`;surface.dataset.outputStage=String(index);return setFocus(surface.querySelector('.nb-road-output'));
 }
